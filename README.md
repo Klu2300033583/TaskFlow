@@ -200,9 +200,11 @@ Task APIs require JWT Bearer authentication.
 
 ![Add Task](screenshots/add-task.png)
 
-### Database
+### MongoDB Database
 
-![MongoDB Database](screenshots/database.png)
+![MongoDB Database View 1](screenshots/database1.png)
+
+![MongoDB Database View 2](screenshots/database2.png)
 
 ## AI Development Experience – Code0
 
