@@ -405,12 +405,13 @@ Automated tests are not currently included.
 
 ## Deployment
 
-Frontend: [Add deployed frontend URL]
+## Deployment
 
-Backend: [Add deployed backend URL]
+Frontend: [TaskFlow Live Website](https://task-flow-chi-liart.vercel.app/)
 
-GitHub Repository:
-https://github.com/Klu2300033583/TaskFlow.git
+Backend: [TaskFlow API Health Check](https://taskflow-backend-4q6j.onrender.com/api/health)
+
+GitHub Repository: [TaskFlow](https://github.com/Klu2300033583/TaskFlow)
 
 ## Security
 
