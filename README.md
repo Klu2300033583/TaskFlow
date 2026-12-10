@@ -96,7 +96,7 @@ TaskFlow/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TaskFlow.git
+git clone https://github.com/Klu2300033583/TaskFlow
 cd TaskFlow
 ```
 
@@ -304,35 +304,79 @@ The security review and proposed improvement plan were completed and approved. I
 
 ![Code0 Verification Review](screenshots/code0-activity-3-verification.png)
 
-### Activity 4 – API Testing Assistance
 
-**Task:** Used Code0 to prepare and review API test scenarios.
+### Code0 Activity 4 – API Testing Assistance
 
-**Activities:**
-- Registration and login testing.
-- JWT authorization testing.
-- Task creation and retrieval.
-- Task updates and deletion.
-- Invalid request and error handling scenarios.
+**Tool:** Code0 VS Code Extension with GitHub Copilot.
 
-**Independent Verification:** Executed the applicable requests using Postman.
+**Task:** Prepare a comprehensive manual API testing plan.
 
-**Outcome:** [Document actual test results.]
+**Activities performed:**
+- Reviewed registration and login test scenarios.
+- Examined JWT authorization requirements.
+- Prepared CRUD API test cases.
+- Reviewed invalid task IDs.
+- Examined cross-user task access.
+- Reviewed MongoDB persistence testing.
+- Prepared expected HTTP response codes.
 
-### Activity 5 – Frontend and Backend Integration Review
+**Independent Verification:**
 
-**Task:** Used Code0 to inspect React and Express integration.
+Used Postman to test authentication and task management APIs. Additional test results were documented separately.
 
-**Activities:**
-- Reviewed Axios configuration.
-- Examined JWT request headers.
-- Checked login and logout behaviour.
-- Reviewed task CRUD integration.
-- Investigated frontend error handling.
+**Outcome:**
 
-**Independent Verification:** Tested application workflows in the browser and checked MongoDB persistence.
+Code0 generated a comprehensive 14-scenario API testing checklist. Registration, login, task creation, updating and deletion were independently tested using Postman during development. Additional test scenarios were identified for further validation.
 
-**Outcome:** [Document suggestions and verified changes.]
+**Evidence:**
+
+![Code0 API Testing Plan](screenshots/code0-activity-4.png)
+
+
+
+### Code0 Activity 5 – Frontend and Backend Integration Review
+
+**Tool:** Code0 VS Code Extension with GitHub Copilot.
+
+**Task:** Review the integration between React frontend, Express backend and MongoDB.
+
+**Activities performed:**
+- Reviewed Axios API configuration and base URL.
+- Examined JWT token attachment to API requests.
+- Reviewed user registration and login integration.
+- Examined authentication state management.
+- Reviewed dashboard task loading.
+- Examined task creation, editing and deletion.
+- Reviewed task status updates.
+- Checked search and filtering functionality.
+- Examined logout and token handling.
+- Reviewed API error handling and frontend/backend validation.
+
+**Key Findings:**
+
+- Axios configuration is consistent with backend API routes.
+- JWT Bearer tokens are attached to protected requests.
+- Task operations use authenticated user ownership.
+- Centralized handling of unauthorized responses could be improved.
+- Loading and error states could be made more consistent.
+- Server-side pagination would improve scalability.
+- Frontend and backend validation rules should remain synchronized.
+
+**Independent Verification:**
+
+The application workflows had previously been tested using the browser and Postman. Code0's Activity 5 review itself was source-code inspection and did not execute the application.
+
+**Outcome:**
+
+Code0 completed a source-code integration review and identified potential improvements in authentication handling, API error management, task loading and validation consistency. The review did not execute the application or modify files.
+
+**Evidence:**
+
+![Code0 Frontend Backend Integration Review](screenshots/code0-activity-5.png)
+![Code0 Frontend Backend Integration Review](screenshots/code0-activity-5[2].png)
+![Code0 Frontend Backend Integration Review](screenshots/code0-activity-5[3].png)
+![Code0 Frontend Backend Integration Review](screenshots/code0-activity-5[4].png)
+
 
 ## Testing
 
@@ -364,7 +408,7 @@ Frontend: [Add deployed frontend URL]
 Backend: [Add deployed backend URL]
 
 GitHub Repository:
-https://github.com/YOUR_USERNAME/TaskFlow
+https://github.com/Klu2300033583/TaskFlow.git
 
 ## Security
 
